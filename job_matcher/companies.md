@@ -54,7 +54,6 @@ Israel.
 | Payoneer | — | gh:payoneer | |
 | Riskified | — | gh:riskified | |
 | Forter | — | gh:forter | |
-| Earnix | — | discover | Ramat Gan |
 
 ## Enterprise software, telecom & cyber
 
