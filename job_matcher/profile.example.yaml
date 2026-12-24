@@ -84,6 +84,7 @@ preferences:
       - SQL (any SQL database -- MS SQL Server, PostgreSQL, MySQL, Oracle, ...)
       - Elastic
       - Splunk
+      - AI-assisted development tools (GitHub Copilot, Claude Code) and general GenAI tools (ChatGPT, Gemini) -- using them, not building LLM products
   nice_to_have:
     - equity
     - 4-day work week
