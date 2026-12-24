@@ -62,10 +62,16 @@ true, a senior software engineer/developer individual-contributor role (set \
 "qualified_via": "required_language_senior"). Junior/mid-level roles don't pass \
 via (a). OR
   (b) language_gate.allow_language_agnostic_leadership is true, the role is a \
-team lead / tech lead / engineering manager of an R&D team, and its requirements \
-name NO specific programming language at all (generic phrases like "strong \
-software engineering background" or "hands-on coding" don't name one). Set \
-"qualified_via": "language_agnostic_leadership". OR
+team lead / tech lead / team manager / development manager of an R&D team (not \
+a group manager over team leads), and its requirements do not REQUIRE any \
+specific programming language (generic phrases like "strong software \
+engineering background" or "hands-on coding" don't name one). Database/query \
+skills such as SQL, PL/SQL or Oracle (and anything in \
+language_gate.non_programming_skills) are NOT programming languages here and \
+don't fail the gate. A language listed only as a nice-to-have/advantage, or as \
+one alternative in a list that also accepts a required language (e.g. "Java, \
+C++ or similar"), doesn't fail it either. Set "qualified_via": \
+"language_agnostic_leadership". OR
   (c) language_gate.allow_project_product_manager_roles is true, the role is a \
 project manager or product manager role, and it does NOT require prior \
 project/product-management experience (years as a PM, managing projects with \
