@@ -66,6 +66,12 @@ every round:
   posting and apply the hard exclusions (real-time, computer vision,
   embedded, ...).
 - getajob.careers (Israeli tech-lead listings), Drushim.co.il
+- Hebrew queries as well as English ones on LinkedIn and Drushim (e.g. ראש צוות
+  פיתוח, מוביל/ה טכנולוגי/ת, מנהל/ת פרויקט תוכנה) -- many postings are
+  Hebrew-only.
+- Finance and enterprise employers' own career sites (CAL, Isracard, Max, the
+  major banks and insurers), which often post only there. Sites that block
+  bots are covered from a HAR export the user saves in a browser.
 - Any other board reachable without login. Indeed and Glassdoor block
   automated access; Comeet needs per-company tokens; IAI's own site
   (jobs.iai.co.il) blocks bots, so IAI roles come via LinkedIn.
