@@ -65,8 +65,9 @@ preferences:
   #       engineer/developer role, OR
   #   (b) `allow_language_agnostic_leadership` is true and it's a team lead /
   #       tech lead / team manager role whose requirements don't *require* a
-  #       programming language. `non_programming_skills` (SQL, Oracle, ...)
-  #       don't count as languages; neither do nice-to-haves, OR
+  #       programming language other than required_languages. Required
+  #       `qualified_skills` (skills you have) don't fail it; neither do
+  #       nice-to-haves, OR
   #   (c) `allow_project_product_manager_roles` is true and it's a project /
   #       product manager role that does NOT require prior PM experience
   #       (open to moving in from an R&D lead role) and accepts a CS degree.
@@ -79,10 +80,10 @@ preferences:
     allow_senior_engineer_roles: true
     allow_language_agnostic_leadership: true
     allow_project_product_manager_roles: true
-    non_programming_skills:
-      - SQL
-      - PL/SQL
-      - Oracle
+    qualified_skills:
+      - SQL (any SQL database -- MS SQL Server, PostgreSQL, MySQL, Oracle, ...)
+      - Elastic
+      - Splunk
   nice_to_have:
     - equity
     - 4-day work week

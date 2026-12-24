@@ -65,10 +65,10 @@ via (a). OR
 team lead / tech lead / team manager / development manager of an R&D team (not \
 a group manager over team leads), and its requirements do not REQUIRE any \
 specific programming language (generic phrases like "strong software \
-engineering background" or "hands-on coding" don't name one). Database/query \
-skills such as SQL, PL/SQL or Oracle (and anything in \
-language_gate.non_programming_skills) are NOT programming languages here and \
-don't fail the gate. A language listed only as a nice-to-have/advantage, or as \
+engineering background" or "hands-on coding" don't name one). Required skills \
+listed in language_gate.qualified_skills are ones the candidate has, so they \
+don't fail the gate ("SQL" covers any SQL database: MS SQL Server, PostgreSQL, \
+MySQL, Oracle, ...). A language listed only as a nice-to-have/advantage, or as \
 one alternative in a list that also accepts a required language (e.g. "Java, \
 C++ or similar"), doesn't fail it either. Set "qualified_via": \
 "language_agnostic_leadership". OR
