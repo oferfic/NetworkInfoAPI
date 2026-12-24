@@ -20,6 +20,9 @@ When a round finds a company's URL or method, update its row. When a portal
 listed here, add the employer. Remove a company only if it stops hiring in
 Israel.
 
+**Excluded employers** — never access their sites, never list their jobs, never
+add them back: **SHVA** (שב"א).
+
 ## Defense & aerospace
 
 | Company | Careers URL | Method | Notes |
@@ -56,7 +59,6 @@ Israel.
 | Clal | https://www.clalbit.co.il/careers/ | chrome | technology tab |
 | Phoenix | https://www.fnx.co.il/career/open-positions/ | chrome | blocks bots |
 | Menora Mivtachim | https://www.menoramivt.co.il/job-posting/jobs | chrome | all-jobs link (adamtotal) |
-| SHVA | — | discover | Holon; payments, C/C++ |
 | Payoneer | — | gh:payoneer | |
 | Riskified | — | gh:riskified | |
 | Forter | — | gh:forter | |
